@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rullagnene - Africhella</title>
+    <style>
+      body {
+        margin: 0;
+        color: #242424;
+        background: #f7f7f7;
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 1.5rem;
+      }
+      section {
+        margin: 2rem 0;
+        padding: 1rem;
+        background: white;
+        border-radius: 0.5rem;
+      }
+      a { color: #075c92; }
+    </style>
+    <script type="module">
+      import { GrooveDisplay } from 'https://ramatomo.github.io/GrooveScribe/js/groove_display.js';
+
+      window.addEventListener('load', () => {
+        GrooveDisplay.AddGrooveDisplayToElementId(
+          'ritmo-1',
+          '?TimeSig=4/4&Div=16&Title=Africhella&Comments=Fig.%201%20&Tempo=100&Measures=1&H=|----------------|&S=|OOgObbbbbg-OO-b-|&K=|----------------|',
+          true,
+          false
+        );
+        GrooveDisplay.AddGrooveDisplayToElementId(
+          'ritmo-2',
+          '?TimeSig=7/4&Div=16&Title=Africhella&Comments=Fig.%202%20&Tempo=100&Measures=1&MetronomeFreq=4&H=|----------------------------|&S=|ObgOObgOOgOgOgOgObgOObgOOgOg|&K=|----------------------------|',
+          true,
+          false
+        );
+      });
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>Rullagnene</h1>
+      <h2>Africhella</h2>
+      <nav aria-label="Indice dei ritmi">
+        <h3>Indice</h3>
+        <ul>
+          <li><a href="#figura-1">Figura 1</a></li>
+          <li><a href="#figura-2">Figura 2</a></li>
+        </ul>
+      </nav>
+      <section id="figura-1">
+        <h3>Figura 1</h3>
+        <div id="ritmo-1"></div>
+      </section>
+      <section id="figura-2">
+        <h3>Figura 2</h3>
+        <div id="ritmo-2"></div>
+      </section>
+    </main>
+  </body>
+</html>
