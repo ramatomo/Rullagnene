@@ -124,13 +124,13 @@ export const canzoni = [
   ['Tre Botte', [
     ['Figura 1', '?TimeSig=4/4&Div=12&Tempo=100&Measures=2&H=|------------|------------|&S=|OggggOgggggO|gggOgOOggOgO|&K=|------------|------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=12&Tempo=100&Measures=1&H=|------------|&S=|OgOgOgOOOOOO|&K=|------------|&Stickings=|------RRLRRL|'],
-  ], { notapiedepagina: 'Verificata - 29/04/2025. Nello stacco (da scrivere) ci si piega in avanti' }],
+  ], { notapiedepagina: 'Verificata - 29/04/2025' }],
   ['Venti', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|----------------|----------------|&S=|ggOOggOOggOgggOg|ggOOggOOggOOgOOg|&K=|----------------|----------------|'],
     ['paperella', '?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|----------------|----------------|&S=|ggOOggOOggbgggbg|ggOOggOOggOOgOOg|&K=|----------------|----------------|'],
-  ], { notapiedepagina: 'Verificata - 21/05/2026; Verificata fig1, papera da verificare - 29/05/2026' }],
+  ], { notapiedepagina: 'Verificata - 21/05/2026', noteSottoTitolo: 'Nello stacco (da scrivere) ci si piega in avanti' }],
   ['Zeluis', [
     ['Figura 1', '?TimeSig=4/4&Div=32&Tempo=120&Measures=1&H=|--------------------------------|&S=|O-g-g-O-g-g-O-g-O-g-g-O-g-ooO-O-|&K=|--------------------------------|'],
     ['Paperella', '?TimeSig=4/4&Div=16&Tempo=120&Measures=2&H=|----------------|----------------|&S=|OggOggOgoooooooo|OggOggOgOggOOggg|&K=|----------------|----------------|'],
-  ], { notapiedepagina: 'Verificata - 21/05/2026; Verificata fig1, papera da verificare - 29/05/2026' }],
+  ], { notapiedepagina: 'Verificata fig1, papera da verificare - 29/05/2026' }],
 ];
