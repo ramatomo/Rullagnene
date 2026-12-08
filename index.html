@@ -17,6 +17,22 @@
         margin: 0 auto;
         padding: 1.5rem;
       }
+      .site-header {
+        margin: -1.5rem -1.5rem 2rem;
+        padding: 2.5rem 1.5rem;
+        background: #ff7575;
+        border-radius: 0 0 1rem 1rem;
+        text-align: center;
+      }
+      .site-header h1 {
+        margin: 0;
+        font-size: clamp(2.5rem, 8vw, 4rem);
+        line-height: 1.1;
+      }
+      .site-subtitle {
+        margin: 0.75rem 0 0;
+        font-size: 1.25rem;
+      }
       article {
         margin-top: 2rem;
         border-top: 4px solid #ff7575;
@@ -95,7 +111,10 @@
   </head>
   <body>
     <main>
-      <h1>Rullagnene</h1>
+      <header class="site-header">
+        <h1>Rullagnene</h1>
+        <p class="site-subtitle">La Bibbia del Rullante</p>
+      </header>
       <nav aria-label="Indice delle canzoni">
         <h2>Indice</h2>
         <ul></ul>
