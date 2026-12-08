@@ -100,7 +100,7 @@ export const canzoni = [
   ['Samba Reggae Dudu', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=90&Measures=1&H=|----------------|&S=|ggOOggOOggOOggOO|&K=|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=32&Tempo=90&Measures=2&H=|--------------------------------|--------------------------------|&S=|g-g-O-g-g-g-O-g-g-g-O-g-g-g-O-g-|g-g-O-g-ooooo-o-g-g-O-g-g-g-O-g-|&K=|--------------------------------|--------------------------------|'],
-  ], { notapiedepagina: 'Verificata - 26/05/2026', notaSottoTitolo: 'Durante l'assolo Repi, quando si da il colpo in risposta, in totale sono SOLO 4 VOLTE' }],
+  ], { notapiedepagina: 'Verificata - 26/05/2026', notaSottoTitolo: "Durante l'assolo Repi, quando si da il colpo in risposta, in totale sono SOLO 4 VOLTE" }],
   ['Sanky', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=100&Measures=2&H=|----------------|----------------|&S=|OggOggOgggOgggOg|OggOggOgggOgOOgO|&K=|----------------|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=100&Measures=4&H=|----------------|----------------|----------------|----------------|&S=|OggOOggOOgOgOOgO|OggOOggOOgOgOOgO|bggObggOOgOgOOgO|bggObggOOgOgOOgO|&K=|----------------|----------------|----------------|----------------|'],
