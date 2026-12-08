@@ -37,7 +37,7 @@ che chiude l'elenco. Per esempio:
   ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=75&Measures=1&H=|----------------|&S=|ggOgggOgggOgggOg|&K=|----------------|',
     { prima: 'Nota sopra il ritmo', dopo: 'Nota sotto il ritmo' }],
   ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ggOgggOgggOOggOO|&K=|----------------|'],
-], { nota: 'Nota in fondo alla canzone' }],
+], { notapiedepagina: 'Nota in fondo alla canzone' }],
 ```
 
 I ritmi nell'esempio sono dimostrativi: sostituiscili con quelli desiderati.
@@ -75,7 +75,7 @@ il tag `<iframe>`.
   la lista dei ritmi. Appare in piccolo tra il titolo della canzone e il primo
   ritmo.
 - **Nota della canzone:** scrivi il testo tra le virgolette del campo
-  `{ nota: '' }` dopo la lista dei ritmi. Appare in piccolo sotto tutti i
+  `{ notapiedepagina: '' }` dopo la lista dei ritmi. Appare in piccolo sotto tutti i
   ritmi; se è vuota non viene mostrata. Africhella contiene già un esempio.
 - **Nota di un ritmo:** aggiungi `{ prima: 'Testo', dopo: 'Testo' }` dopo
   i parametri di quel ritmo. Puoi usare solo `prima`, solo `dopo` oppure
