@@ -93,14 +93,14 @@ export const canzoni = [
     ['Casina', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOgOOggOOgg|&K=|----------------|'],
     ['Mosè (clave son?)', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOgggOgOggg|&K=|----------------|'],
     ['Fig. 1 STACCO Fig. 2????', '?TimeSig=4/4&Div=16&Tempo=120&Measures=3&H=|----------------|----------------|----------------|&S=|OggOggOgOgOgOOgO|OO-OO-O-O-------|OggOggOgOOggOOgg|&K=|----------------|oo-oo-o-o---o--o|----------------|'],
-  ], { notapiedepagina: 'VerifiCATA - 03/07/2026. Figure uguali a SAMBA RIO tranne la principale che ha il buzzroll alla fine' }],
+  ], { notapiedepagina: 'VerifiCATA - 03/07/2026' }],
   ['Sambão', [
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=120&Measures=2&H=|----------------|----------------|&S=|OggOggOgOgOgOOgO|OggOggOgOgOgb--O|&K=|----------------|----------------|'],
-  ], { notapiedepagina: "27/11/2026. Durante l'assolo Repi, quando si da il colpo in risposta, in totale sono SOLO 4 VOLTE" }],
+  ], { notapiedepagina: "27/11/2026" , notaSottoTitolo: 'Figure uguali a SAMBA RIO tranne la principale che ha il buzzroll alla fine' }],
   ['Samba Reggae Dudu', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=90&Measures=1&H=|----------------|&S=|ggOOggOOggOOggOO|&K=|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=32&Tempo=90&Measures=2&H=|--------------------------------|--------------------------------|&S=|g-g-O-g-g-g-O-g-g-g-O-g-g-g-O-g-|g-g-O-g-ooooo-o-g-g-O-g-g-g-O-g-|&K=|--------------------------------|--------------------------------|'],
-  ], { notapiedepagina: 'Verificata - 26/05/2026' }],
+  ], { notapiedepagina: 'Verificata - 26/05/2026', notaSottoTitolo: 'Durante l'assolo Repi, quando si da il colpo in risposta, in totale sono SOLO 4 VOLTE' }],
   ['Sanky', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=100&Measures=2&H=|----------------|----------------|&S=|OggOggOgggOgggOg|OggOggOgggOgOOgO|&K=|----------------|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=100&Measures=4&H=|----------------|----------------|----------------|----------------|&S=|OggOOggOOgOgOOgO|OggOOggOOgOgOOgO|bggObggOOgOgOOgO|bggObggOOgOgOOgO|&K=|----------------|----------------|----------------|----------------|'],
