@@ -74,18 +74,18 @@ export const canzoni = [
   ['Rumba', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=100&Measures=1&H=|----------------|&S=|ggOOgOOgggOOgOOg|&K=|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=32&Tempo=100&Measures=2&H=|--------------------------------|--------------------------------|&S=|O-g-g-O-g-g-O-g-O-g-g-O-g-g-O-g-|O-g-g-O-g-g-O-g-ooooo---O---O---|&K=|--------------------------------|--------------------------------|'],
-  ], { notapiedepagina: 'VerifiCATO - 20/10/2025' }],
+  ], { notapiedepagina: 'VerifiCATA - 13/09/2026' }],
   ['Rumba del Giglio', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=106&Measures=2&H=|----------------|----------------|&S=|ggOgggOgggOOgOOg|ggOgggOgggOOOOOg|&K=|----------------|----------------|'],
     ['Figura 2', '?TimeSig=12/8&Div=8&Tempo=106&Measures=2&H=|------------|------------|&S=|OggOggOgOggg|OggOggOOOOgg|&K=|------------|------------|'],
-  ], { notapiedepagina: 'VerifiCATA - 13/09/2026' }],
+  ], { notapiedepagina: '24/01/2025' }],
   ['Samba a mano', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=110&Measures=2&H=|----------------|----------------|&S=|x--xo-x---x-b---|x--xo-x---x-oxxo|&K=|----------------|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=110&Measures=2&H=|----------------|----------------|&S=|O--OO-O---O-b---|O--OO-O---O-OOOO|&K=|----------------|----------------|'],
-  ], { notapiedepagina: '24/01/2025' }],
+  ], { notapiedepagina: '27/11/2026 - Verificato Ciccio' }],
   ['Samba Duro', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ggOgggOgggOgggOg|&K=|----------------|'],
-  ], { notapiedepagina: '27/11/2026 - Verificato Ciccio' }],
+  ], { notapiedepagina: '30/05/2026' }],
   ['Samba Rio', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOOggOOggOOggO|&K=|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOgOgOgOOgO|&K=|----------------|'],
@@ -93,42 +93,42 @@ export const canzoni = [
     ['Casina', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOgOOggOOgg|&K=|----------------|'],
     ['Mosè (clave son?)', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOgggOgOggg|&K=|----------------|'],
     ['Fig. 1 STACCO Fig. 2????', '?TimeSig=4/4&Div=16&Tempo=120&Measures=3&H=|----------------|----------------|----------------|&S=|OggOggOgOgOgOOgO|OO-OO-O-O-------|OggOggOgOOggOOgg|&K=|----------------|oo-oo-o-o---o--o|----------------|'],
-  ], { notapiedepagina: '30/05/2026' }],
+  ], { notapiedepagina: 'VerifiCATA - 03/07/2026. Figure uguali a SAMBA RIO tranne la principale che ha il buzzroll alla fine' }],
   ['Sambão', [
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=120&Measures=2&H=|----------------|----------------|&S=|OggOggOgOgOgOOgO|OggOggOgOgOgb--O|&K=|----------------|----------------|'],
-  ], { notapiedepagina: 'VerifiCATA - 03/07/2026. Figure uguali a SAMBA RIO tranne la principale che ha il buzzroll alla fine' }],
+  ], { notapiedepagina: "27/11/2026. Durante l'assolo Repi, quando si da il colpo in risposta, in totale sono SOLO 4 VOLTE" }],
   ['Samba Reggae Dudu', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=90&Measures=1&H=|----------------|&S=|ggOOggOOggOOggOO|&K=|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=32&Tempo=90&Measures=2&H=|--------------------------------|--------------------------------|&S=|g-g-O-g-g-g-O-g-g-g-O-g-g-g-O-g-|g-g-O-g-ooooo-o-g-g-O-g-g-g-O-g-|&K=|--------------------------------|--------------------------------|'],
-  ], { notapiedepagina: "27/11/2026. Durante l'assolo Repi, quando si da il colpo in risposta, in totale sono SOLO 4 VOLTE" }],
+  ], { notapiedepagina: 'Verificata - 26/05/2026' }],
   ['Sanky', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=100&Measures=2&H=|----------------|----------------|&S=|OggOggOgggOgggOg|OggOggOgggOgOOgO|&K=|----------------|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=100&Measures=4&H=|----------------|----------------|----------------|----------------|&S=|OggOOggOOgOgOOgO|OggOOggOOgOgOOgO|bggObggOOgOgOOgO|bggObggOOgOgOOgO|&K=|----------------|----------------|----------------|----------------|'],
-  ], { notapiedepagina: 'Verificata - 26/05/2026' }],
+  ], { notapiedepagina: 'Verificata - 21/03/2026' }],
   ['Sei Ottavi', [
     ['Figura 1', '?TimeSig=6/8&Div=32&Tempo=90&Measures=1&H=|------------------------|&S=|O-g-O-g-OoO-g-O-g-O-g-Oo|&K=|------------------------|'],
     ['Figura 1 semplificata', '?TimeSig=6/8&Div=32&Tempo=90&Measures=1&H=|------------------------|&S=|O---O---OoO---O---O---Oo|&K=|------------------------|'],
-  ], { notapiedepagina: 'Verificata - 21/03/2026' }],
+  ], { notapiedepagina: '26/11/2024' }],
   ['Sette Ottavi', [
     ['Figura 1', '?TimeSig=7/8&Div=32&Tempo=110&Measures=2&H=|----------------------------|----------------------------|&S=|O-g-g-O-g-g-O-g-O-g-g-O-g-g-|oooog-O-g-g-O-g-O-g-g-O-g-g-|&K=|----------------------------|----------------------------|'],
-  ], { notapiedepagina: '26/11/2024' }],
+  ], { notapiedepagina: 'Verificata - 26/06/2026' }],
   ['Tamba', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOgOgOgObbO|&K=|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OgOgOgOgOOgOgOOg|&K=|----------------|'],
     ['Figura 3', '?TimeSig=4/4&Div=16&Tempo=120&Measures=2&H=|----------------|----------------|&S=|ggggOggOggggOggg|ggggOggOggOgOggg|&K=|----------------|----------------|'],
-  ], { notapiedepagina: 'Verificata - 26/06/2026' }],
+  ], { notapiedepagina: 'Verificata - Fig 1 ultimo 4° sarebbe tutto PRESS - 31/10/2025' }],
   ['Timbalada', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=110&Measures=1&H=|----------------|&S=|ggOgggOgggOgggOg|&K=|----------------|'],
     ['Figura 2 (3 e 4)', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ggggOgggggggOggg|&K=|----------------|'],
-  ], { notapiedepagina: 'Verificata - Fig 1 ultimo 4° sarebbe tutto PRESS - 31/10/2025' }],
+  ], { notapiedepagina: 'VerifiCATA - 3/09/2026' }],
   ['Tre Botte', [
     ['Figura 1', '?TimeSig=4/4&Div=12&Tempo=100&Measures=2&H=|------------|------------|&S=|OggggOgggggO|gggOgOOggOgO|&K=|------------|------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=12&Tempo=100&Measures=1&H=|------------|&S=|OgOgOgOOOOOO|&K=|------------|&Stickings=|------RRLRRL|'],
-  ], { notapiedepagina: 'VerifiCATA - 3/09/2026' }],
+  ], { notapiedepagina: 'Verificata - 29/04/2025. Nello stacco (da scrivere) ci si piega in avanti' }],
   ['Venti', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|----------------|----------------|&S=|ggOOggOOggOgggOg|ggOOggOOggOOgOOg|&K=|----------------|----------------|'],
     ['paperella', '?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|----------------|----------------|&S=|ggOOggOOggbgggbg|ggOOggOOggOOgOOg|&K=|----------------|----------------|'],
-  ], { notapiedepagina: 'Verificata - 29/04/2025. Nello stacco (da scrivere) ci si piega in avanti' }],
+  ], { notapiedepagina: 'Verificata - 21/05/2026; Verificata fig1, papera da verificare - 29/05/2026' }],
   ['Zeluis', [
     ['Figura 1', '?TimeSig=4/4&Div=32&Tempo=120&Measures=1&H=|--------------------------------|&S=|O-g-g-O-g-g-O-g-O-g-g-O-g-ooO-O-|&K=|--------------------------------|'],
     ['Paperella', '?TimeSig=4/4&Div=16&Tempo=120&Measures=2&H=|----------------|----------------|&S=|OggOggOgoooooooo|OggOggOgOggOOggg|&K=|----------------|----------------|'],
