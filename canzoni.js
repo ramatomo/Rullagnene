@@ -56,7 +56,7 @@ export const canzoni = [
   ], { nota: 'Passettini: lato dx/sx - giro dx/giro sx - avanti dx/ avanti sx - dietro dx/dietro sx (8/4 a figura)' }],
   ['Olodum', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOOggOgOggg|&K=|----------------|'],
-  ], { nota: 'Verificata - 25/05/2026' }],
+  ], { nota: 'Verificata - 25/05/2026; 16/05/2026' }],
   ['*Piniño', [], { nota: '' }],
   ['Pizzica', [
     ['Figura 1', '?TimeSig=4/4&Div=24&Tempo=100&Measures=2&H=|------------------------|------------------------|&S=|ggggggOgggggggggggOggggg|ggggggOgggggggggggOOOOgg|&K=|------------------------|------------------------|'],
