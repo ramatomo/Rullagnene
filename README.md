@@ -71,6 +71,9 @@ il tag `<iframe>`.
 
 ## Aggiungere o modificare note
 
+- **Nota sotto il titolo:** usa il campo `{ notaSottoTitolo: 'Testo' }` dopo
+  la lista dei ritmi. Appare in piccolo tra il titolo della canzone e il primo
+  ritmo.
 - **Nota della canzone:** scrivi il testo tra le virgolette del campo
   `{ nota: '' }` dopo la lista dei ritmi. Appare in piccolo sotto tutti i
   ritmi; se è vuota non viene mostrata. Africhella contiene già un esempio.

@@ -16,7 +16,7 @@ export const canzoni = [
   ['Fuego', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=110&Measures=4&H=|----------------|----------------|----------------|----------------|&S=|ggggOgggggggOggg|ggggOgggggggOOgg|ggggOgggggggOggg|OgOOgOggggggOOgg|&K=|----------------|----------------|----------------|----------------|'],
     ['Figura 2', '?TimeSig=4/4&Div=16&Tempo=55&Measures=1&H=|----------------|&S=|ggOgggOgggOgggb-|&K=|----------------|'],
-  ], { nota: '24/01/2025' }],
+  ], { nota: '24/01/2025', notaSottoTitolo: 'INZIANO RULLANTI' }],
   ['Funky', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOOggOgOggOggg|&K=|----------------|'],
   ], { nota: "Verificato - (ad oggi i rullanti mettono l'ultimo accento su ultimo 1/16 della 3a quartina che in spartito non c'è) - 31/05/2026" }],

@@ -64,6 +64,7 @@
           const intestazione = document.createElement('h2');
           intestazione.textContent = titolo;
           canzone.append(intestazione);
+          aggiungiNota(canzone, opzioni.notaSottoTitolo, 'song-note');
           main.append(canzone);
 
           ritmi.forEach(([nome, parametri, note = {}], numero) => {
