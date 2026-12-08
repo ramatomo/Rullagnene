@@ -1,5 +1,15 @@
-// Ogni ritmo contiene il nome visualizzato e i parametri musicali di GrooveScribe.
+// Formato e istruzioni per aggiungere note: vedere README.md.
 export const canzoni = [
+  ['Africhella', [
+    ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=100&Measures=1&H=|----------------|&S=|OOgObbbbbg-OO-b-|&K=|----------------|'],
+    ['Figura 2', '?TimeSig=7/4&Div=16&Tempo=100&Measures=1&MetronomeFreq=4&H=|----------------------------|&S=|ObgOObgOOgOgOgOgObgOObgOOgOg|&K=|----------------------------|'],
+  ], { nota: '26/05/2026 - fig. 1 presa da appaunti Cata. fig.2 da video didattica' }],
+  ['Bindindo', [
+    ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=75&Measures=1&H=|----------------|&S=|ggOgggOgggOgggOg|&K=|----------------|'],
+  ]],
+  ['Bruno J', [
+    ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ggOgggOgggOOggOO|&K=|----------------|'],
+  ]],
   ['Ditini', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOgOgOgOOgO|&K=|----------------|'],
   ]],

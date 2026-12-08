@@ -38,34 +38,16 @@
       import { canzoni } from './canzoni.js';
 
       window.addEventListener('load', () => {
-        GrooveDisplay.AddGrooveDisplayToElementId(
-          'ritmo-1',
-          '?TimeSig=4/4&Div=16&Tempo=100&Measures=1&H=|----------------|&S=|OOgObbbbbg-OO-b-|&K=|----------------|',
-          true,
-          false
-        );
-        GrooveDisplay.AddGrooveDisplayToElementId(
-          'ritmo-2',
-          '?TimeSig=7/4&Div=16&Tempo=100&Measures=1&MetronomeFreq=4&H=|----------------------------|&S=|ObgOObgOOgOgOgOgObgOObgOOgOg|&K=|----------------------------|',
-          true,
-          false
-        );
-        GrooveDisplay.AddGrooveDisplayToElementId(
-          'bindindo-ritmo-1',
-          '?TimeSig=4/4&Div=16&Tempo=75&Measures=1&H=|----------------|&S=|ggOgggOgggOgggOg|&K=|----------------|',
-          true,
-          false
-        );
-        GrooveDisplay.AddGrooveDisplayToElementId(
-          'bruno-j-ritmo-1',
-          '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ggOgggOgggOOggOO|&K=|----------------|',
-          true,
-          false
-        );
-
         const indice = document.querySelector('nav ul');
         const main = document.querySelector('main');
-        for (const [titolo, ritmi] of canzoni) {
+        const aggiungiNota = (contenitore, testo, classe) => {
+          if (!testo) return;
+          const paragrafo = document.createElement('p');
+          paragrafo.textContent = testo;
+          if (classe) paragrafo.className = classe;
+          contenitore.append(paragrafo);
+        };
+        for (const [titolo, ritmi, opzioni = {}] of canzoni) {
           const id = titolo.toLowerCase().normalize('NFD')
             .replace(/[\u0300-\u036f]/g, '')
             .replace(/[^a-z0-9]+/g, '-')
@@ -84,16 +66,23 @@
           canzone.append(intestazione);
           main.append(canzone);
 
-          ritmi.forEach(([nome, parametri], numero) => {
+          ritmi.forEach(([nome, parametri, note = {}], numero) => {
             const sezione = document.createElement('section');
+            if (id === 'africhella') sezione.id = 'figura-' + (numero + 1);
             const sottotitolo = document.createElement('h3');
             sottotitolo.textContent = nome;
             const ritmo = document.createElement('div');
-            ritmo.id = id + '-ritmo-' + (numero + 1);
-            sezione.append(sottotitolo, ritmo);
+            ritmo.id = id === 'africhella'
+              ? 'ritmo-' + (numero + 1)
+              : id + '-ritmo-' + (numero + 1);
+            sezione.append(sottotitolo);
+            aggiungiNota(sezione, note.prima);
+            sezione.append(ritmo);
+            aggiungiNota(sezione, note.dopo);
             canzone.append(sezione);
             GrooveDisplay.AddGrooveDisplayToElementId(ritmo.id, parametri, true, false);
           });
+          aggiungiNota(canzone, opzioni.nota, 'song-note');
         }
 
         if (location.hash) {
@@ -108,38 +97,8 @@
       <h1>Rullagnene</h1>
       <nav aria-label="Indice delle canzoni">
         <h2>Indice</h2>
-        <ul>
-          <li><a href="#africhella">Africhella</a></li>
-          <li><a href="#bindindo">Bindindo</a></li>
-          <li><a href="#bruno-j">Bruno J</a></li>
-        </ul>
+        <ul></ul>
       </nav>
-      <article id="africhella">
-        <h2>Africhella</h2>
-        <section id="figura-1">
-          <h3>Figura 1</h3>
-          <div id="ritmo-1"></div>
-        </section>
-        <section id="figura-2">
-          <h3>Figura 2</h3>
-          <div id="ritmo-2"></div>
-        </section>
-        <p class="song-note">26/05/2026 - fig. 1 presa da appaunti Cata. fig.2 da video didattica</p>
-      </article>
-      <article id="bindindo">
-        <h2>Bindindo</h2>
-        <section>
-          <h3>Figura 1</h3>
-          <div id="bindindo-ritmo-1"></div>
-        </section>
-      </article>
-      <article id="bruno-j">
-        <h2>Bruno J</h2>
-        <section>
-          <h3>Figura 1</h3>
-          <div id="bruno-j-ritmo-1"></div>
-        </section>
-      </article>
     </main>
   </body>
 </html>
