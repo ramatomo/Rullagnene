@@ -30,10 +30,10 @@ export const canzoni = [
   ], { notapiedepagina: 'Verificato - 13/09/2026' }],
   ['Ilè Aiyè', [
     ['Figura 1', '?TimeSig=4/4&Div=32&Tempo=68&Measures=1&H=|--------------------------------|&S=|O-g-g-O-g-g-O-g-O-g-g-O-g-ooO-O-|&K=|--------------------------------|&Stickings=|------------------------R-RL----|'],
-  ], { notapiedepagina: '10/05/2026' }],
+  ], { notapiedepagina: '10/05/2026', notaSottoTitolo: 'INZIANO RULLANTI' }],
   ['Jungle', [
     ['Figura 1 (inizia Rullanti)', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ggOgggOgggOgggOg|&K=|----------------|'],
-  ], { notapiedepagina: 'Verificato - 20/10/2025' }],
+  ], { notapiedepagina: 'Verificato - 20/10/2025', notaSottoTitolo: 'INZIANO RULLANTI' }],
   ['Locco', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=2&H=|----------------|----------------|&S=|ggOOggOOggOOgggg|ggOOggOOggOOgOOg|&K=|----------------|----------------|'],
   ], { notapiedepagina: 'Verificato - 23/05/2026' }],
@@ -53,10 +53,10 @@ export const canzoni = [
   ], { notapiedepagina: '20/09/2025' }],
   ['Mitica', [
     ['Figura 1', '?TimeSig=4/4&Div=8&Tempo=100&Measures=4&H=|--------|--------|--------|--------|&S=|ggOgggOg|ggOOggOO|ggOgggOg|gOOOgOOO|&K=|--------|--------|--------|--------|'],
-  ], { notapiedepagina: 'Passettini: lato dx/sx - giro dx/giro sx - avanti dx/ avanti sx - dietro dx/dietro sx (8/4 a figura)' }],
+  ], { notapiedepagina: 'Verificata - 25/05/2026' , notaSottoTitolo:'Passettini: lato dx/sx - giro dx/giro sx - avanti dx/ avanti sx - dietro dx/dietro sx (8/4 a figura)' }],
   ['Olodum', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOOggOgOggg|&K=|----------------|'],
-  ], { notapiedepagina: 'Verificata - 25/05/2026; 16/05/2026' }],
+  ], { notapiedepagina: '16/05/2026' }],
   ['*Piniño', [], { notapiedepagina: '' }],
   ['Pizzica', [
     ['Figura 1', '?TimeSig=4/4&Div=24&Tempo=100&Measures=2&H=|------------------------|------------------------|&S=|ggggggOgggggggggggOggggg|ggggggOgggggggggggOOOOgg|&K=|------------------------|------------------------|'],
