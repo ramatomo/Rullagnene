@@ -37,7 +37,7 @@ export const canzoni = [
   ['Locco', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=2&H=|----------------|----------------|&S=|ggOOggOOggOOgggg|ggOOggOOggOOgOOg|&K=|----------------|----------------|'],
   ], { nota: '' }],
-  ['Marivaldo', [
+  ['I Marivaldi', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ggOgggOgggOgggOg|&K=|----------------|'],
   ], { nota: '' }],
   ['Marivaldo Scoiattolo', [
