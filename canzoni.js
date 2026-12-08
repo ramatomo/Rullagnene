@@ -57,6 +57,7 @@ export const canzoni = [
   ['Olodum', [
     ['Figura 1', '?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|OggOggOOggOgOggg|&K=|----------------|'],
   ], { nota: 'Verificata - 25/05/2026' }],
+  ['*Piniño', [], { nota: '' }],
   ['Pizzica', [
     ['Figura 1', '?TimeSig=4/4&Div=24&Tempo=100&Measures=2&H=|------------------------|------------------------|&S=|ggggggOgggggggggggOggggg|ggggggOgggggggggggOOOOgg|&K=|------------------------|------------------------|'],
     ['Sambareggae', '?TimeSig=4/4&Div=16&Tempo=100&Measures=1&H=|----------------|&S=|ggOOggOOggOOggOO|&K=|----------------|'],
@@ -66,6 +67,7 @@ export const canzoni = [
     ['Figura 2', '?TimeSig=6/4&Div=8&Tempo=180&Measures=2&H=|------------|------------|&S=|bgggOggOgOgg|bgOgOggOgOgg|&K=|------------|------------|'],
     ['Figura 3', '?TimeSig=4/4&Div=8&Tempo=180&Measures=4&H=|--------|--------|--------|--------|&S=|ggOgggOg|ggOOggOO|ggOgggOg|ggOOgOOO|&K=|--------|--------|--------|--------|'],
   ], { nota: 'Verificata - 29/04/2025' }],
+  ['*Reggae Abbestia', [], { nota: '' }],
   ['Reven', [
     ['Figura 1', '?TimeSig=7/4&Div=16&Tempo=120&Measures=1&H=|----------------------------|&S=|ggOgggOgggOgggOgggOgggOgggOg|&K=|----------------------------|'],
   ], { nota: 'VERIFICATO - 20/10/2025' }],
